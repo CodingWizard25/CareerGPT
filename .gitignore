@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# ChromaDB
+chroma_db/
+
+# Uploads
+uploads/
+
+# VS Code
+.vscode/
+
+# Docker
+*.tar
+
+#presentatation ppt
+*.pptx
